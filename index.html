@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H58GCY8T6S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-H58GCY8T6S');
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="assets/images/favicon/site.webmanifest">
+  <title>ADMITra | Global Education & Career Planning Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <link href="assets/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+
+<body>
+  <div id="progress-bar"
+    style="position:fixed;top:0;left:0;height:4px;background:var(--accent);width:0%;z-index:9999;transition:width 0.1s linear;border-radius:0 2px 2px 0;">
+  </div>
+
+  <nav class="navbar navbar-expand-xl fixed-top" id="navbar">
+    <div class="container">
+
+      <!-- Logo -->
+      <a href="index.html" aria-label="ADMITra Home" style="display:flex; align-items:center;">
+        <img src="assets/logo.png" alt="ADMITra Logo" style="max-height:80px; width:auto;">
+      </a>
+
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger d-xl-none" id="mobileToggle" aria-label="Open Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+
+      <!-- Desktop Nav -->
+      <div class="collapse navbar-collapse d-none d-xl-flex">
+        <ul class="navbar-nav mx-auto gap-lg-3 text-center">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">
+              Home
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">
+              About
+            </a>
+          </li>
+
+
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" data-bs-toggle="dropdown">
+              Services
+            </a>
+
+            <ul class="dropdown-menu custom-dropdown border-0">
+              <li><a class="dropdown-item" href="career-planning.html">Career Planning</a></li>
+              <li><a class="dropdown-item" href="psychometric-assessments.html">Assessments</a></li>
+              <li><a class="dropdown-item" href="scholastic-coaching.html">Scholastic Coaching</a></li>
+              <li><a class="dropdown-item" href="study-abroad.html">Study Abroad</a></li>
+              <li><a class="dropdown-item" href="ivy-league.html">Ivy League Coaching</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="partner.html">
+              Partner With Us
+            </a>
+          </li>
+        </ul>
+
+        <a href="https://core.admitra.io/b2b-enquiry" target="_blank" class="btn btn-primary rounded-pill px-4 py-3">
+          Be our Business Partner
+        </a>
+      </div>
+
+
+      <!-- Mobile Dropdown -->
+      <div id="mobileDropdown">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <button id="mobileServicesBtn">
+          Services <span>+</span>
+        </button>
+
+        <div id="mobileServicesMenu">
+          <a href="career-planning.html">Career Planning</a>
+          <a href="psychometric-assessments.html">Psychometric Assessments</a>
+          <a href="scholastic-coaching.html">Scholastic Coaching</a>
+          <a href="study-abroad.html">Study Abroad</a>
+          <a href="ivy-league.html">Ivy League Coaching</a>
+        </div>
+        <a href="partner.html">Partner With Us</a>
+
+        <a href="https://core.admitra.io/b2b-enquiry" target="_blank" class="btn btn-primary rounded-pill my-3">
+          Be our Business Partner
+        </a>
+
+      </div>
+
+    </div>
+  </nav>
+  <main>
+    <section class="bg-white d-flex align-items-center position-relative overflow-hidden h-100"
+      style="padding-top: 200px; padding-bottom: 120px;">
+      <svg style="position: absolute; inset: 0; opacity: 0.03; pointer-events: none;" width="100%" height="100%"
+        xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 40" fill="none" stroke="#1B3A6B" stroke-width="1" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)" />
+      </svg>
+
+      <div class="container position-relative z-1">
+        <div class="row align-items-center justify-content-between g-5">
+          <div class="col-lg-5 order-lg-1 order-2 reveal text-center text-lg-start">
+            <div class="section-label revealed mx-auto mx-lg-0">EDUCATION BUSINESS ECOSYSTEM</div>
+            <h1 class="display mb-4">Your Complete Education & <br><em>Career Ecosystem</em></h1>
+            <p class="lead-text mb-4 text-muted"><span class="fw-bold">ADMITra</span> is a B2B education business
+              ecosystem that enables individuals,
+              educators, counselors, entrepreneurs, and institutions to collaborate as Referrers, Advisors, or Business
+              Partners.</p>
+            <p class="lead-text mb-4 text-muted">Through <span class="fw-bold">ADMITra</span>, partners can offer
+              structured education solutions to students and parents, covering everything from academic planning, stream
+              and career selection, psychometric assessments, study abroad guidance, and Ivy League admissions coaching.
+            </p>
+
+
+            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+              <a href="https://core.admitra.io/b2b-enquiry" target="_blank"
+                class="btn rounded-pill btn-primary px-4 py-3">Be our Business Partner</a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 order-lg-2 order-1 reveal position-relative" id="hero-image">
+            <div class="hero-bg-accent"></div>
+            <div class="img-wrap img-hero">
+              <img src="assets/images/home/banner.jpg" alt="Students studying and planning their education journey"
+                loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-offwhite">
+      <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse">
+
+          <div class="col-lg-6 reveal">
+            <div class="section-label">WHY <strong>ADMITra</strong></div>
+            <h2 class="h2 mb-4">We Don't Just Counsel. <br>We <em>Engineer</em> Careers.</h2>
+            <p class="lead-text mb-3">In today's hyper-competitive world, choosing the right career is no
+              longer a choice - <span class="fw-bold">it's a strategy</span>.</p>
+            <p class="body-text mb-3">Yet millions of students struggle with confusion, misinformation, and
+              lack of proper guidance, leading to costly mistakes and missed opportunities.</p>
+            <p class="body-text mb-4"><span class="fw-bold">ADMITra</span> changes that. We deliver a
+              complete, future-ready <span class="fw-bold">Global Education & Career Planning
+                Eco-system</span> designed to give students clarity, confidence, and a competitive edge.
+            </p>
+            <h3 class="h3 text-gradient border-bottom border-2 border-primary d-inline-block pb-1 mb-4">We
+              build EXPERIENCES.</h3>
+
+            <div class="numbered-list">
+              <div class="numbered-item reveal">
+                <div class="item-number">01</div>
+                <div>
+                  <div class="item-title">360° Education & Career Ecosystem</div>
+                  <p class="item-desc">End-to-end Academic guidance from KG to PG.</p>
+                </div>
+              </div>
+              <div class="numbered-item reveal">
+                <div class="item-number">02</div>
+                <div>
+                  <div class="item-title">Data-driven Psychometric Insights</div>
+                  <p class="item-desc">Science-backed assessments to uncover true potential of the
+                    student.</p>
+                </div>
+              </div>
+              <div class="numbered-item reveal">
+                <div class="item-number">03</div>
+                <div>
+                  <div class="item-title">Global Study Pathways & Programs</div>
+                  <p class="item-desc">Access to Global Education & Career opportunities.</p>
+                </div>
+              </div>
+              <div class="numbered-item reveal">
+                <div class="item-number">04</div>
+                <div>
+                  <div class="item-title">Personalized Mentorship</div>
+                  <p class="item-desc">One-on-one guidance that evolves with the student’s goals and
+                    growth.</p>
+                </div>
+              </div>
+              <div class="numbered-item reveal">
+                <div class="item-number">05</div>
+                <div>
+                  <div class="item-title">Scalable Partner Network</div>
+                  <p class="item-desc">A three-tier model: <span class="fw-bold">Be our Referrer, Advisor, or a
+                      Franchise</span>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="img-wrap img-about">
+              <img src="assets/images/home/counselor.jpg" alt="Career counselor mentoring a student" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-accent py-5">
+      <div class="container">
+        <div class="row text-center g-4 align-items-center">
+          <div class="col-md-4 stat-block reveal">
+            <div class="stat-number" data-count="85" data-suffix="%">0%</div>
+            <div class="stat-label mx-auto">of students globally are unsure about their career path after
+              school</div>
+          </div>
+          <div class="col-md-4 stat-block reveal border-start border-end border-primary border-opacity-25 border-0-sm">
+            <div class="stat-number" data-count="3" data-suffix="x">0x</div>
+            <div class="stat-label mx-auto">more students likely to choose the right career only with
+              Structured Counseling.</div>
+          </div>
+          <div class="col-md-4 stat-block reveal">
+            <div class="stat-number" data-count="7.5" data-suffix="Mn+">0Mn+</div>
+            <div class="stat-label mx-auto">students study abroad annually - expected to reach 10Mn by 2030.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-strip bg-offwhite">
+      <div class="container">
+        <p class="statement-text text-center reveal">"Every number here represents <em>a life shaped
+            differently</em> - because someone had the right guidance."</p>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
+      <div class="container">
+        <div class="text-center reveal mx-auto mb-5" style="max-width: 800px;">
+          <div class="section-label w-100 justify-content-center">OUR ECOSYSTEM</div>
+          <h2 class="h2">Referrer → Advisor → <em>Franchise</em></h2>
+          <p class="lead-text mt-3 text-muted">Three Business Models. One Powerful Eco-system.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="card-custom reveal">
+              <span class="badge-custom badge-accent mb-4 text-black">Zero Investment</span>
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+              <h3 class="h3 mb-3">Start Earning, Effortlessly</h3>
+              <p class="body-text">Turn your network into opportunity. Ideal for educators, influencers,
+                and individuals connected with students and parents.</p>
+              <ul class="checklist flex-grow-1">
+                <li>Attractive referral payouts</li>
+                <li>Zero investment or technical knowledge required</li>
+                <li>Complete flexibility - work at your own pace</li>
+              </ul>
+              <a href="https://core.admitra.io/become-referrer/kareer-studio" target="_blank"
+                class="btn btn-outline-primary px-4 py-3 btn-lg w-100 mt-3">Be our Referrer</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card-custom card-featured reveal">
+              <span class="badge-custom badge-accent mb-4 text-black">Most Popular</span>
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <h3 class="h3 mb-3">Become a Certified Career Mentor</h3>
+              <p class="body-text">Designed for professionals, passionate about shaping student’s future - equip
+                yourself with Tools, Training, and Marketing support offered by <span class="fw-bold">ADMITra</span>.
+              </p>
+              <ul class="checklist flex-grow-1">
+                <li>Structured training & certification</li>
+                <li>Advanced psychometric tools</li>
+                <li>Proven marketing framework</li>
+                <li>Enterprise-grade platform</li>
+              </ul>
+              <a href="https://core.admitra.io/b2b-enquiry" target="_blank"
+                class="btn btn-primary px-4 py-3 btn-lg w-100 mt-3">Be our Advisor</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card-custom reveal">
+              <span class="badge-custom badge-accent mb-4 text-black">Maximum Growth</span>
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+                <path d="M3 21h18"></path>
+                <path d="M9 8h1"></path>
+                <path d="M9 12h1"></path>
+                <path d="M9 16h1"></path>
+                <path d="M14 8h1"></path>
+                <path d="M14 12h1"></path>
+                <path d="M14 16h1"></path>
+                <path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"></path>
+              </svg>
+              <h3 class="h3 mb-3">Build Your Education Enterprise</h3>
+              <p class="body-text">Establish and scale your own Education Consulting Business - backed by
+                a proven system, trusted brand, and end-to-end
+                support.</p>
+              <ul class="checklist flex-grow-1">
+                <li>Licensed brand with proven framework</li>
+                <li>Integrated technology platform</li>
+                <li>End-to-end marketing support</li>
+                <li>Full operational backend support</li>
+              </ul>
+              <a href="https://core.admitra.io/b2b-enquiry" target="_blank"
+                class="btn btn-outline-primary px-4 py-3 btn-lg w-100 mt-3">Be our Business Partner</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--<section class="section-pad testimonial-bg"
+      style="background: url(assets/images/home/testimonial-bg.jpg) no-repeat center center/cover;">
+      <div class="container testimonial-content">
+        <div class="text-center reveal mb-5">
+          <div class="section-label w-100 justify-content-center">WHAT THEY SAY</div>
+          <h2 class="h2">Real Stories. <em>Real Impact.</em></h2>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6">
+            <div class="card-custom text-center reveal align-items-center p-4 p-lg-5">
+              <div class="quote-mark">"</div>
+              <p class="body-text fst-italic flex-grow-1 mb-4">ADMITra helped me choose the right career
+                path and secure admission abroad.</p>
+              <div class="avatar">S</div>
+              <span class="badge-custom badge-accent">Student</span>
+              <h3 class="h3 fs-6 m-0">ADMITra Graduate</h3>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card-custom text-center reveal align-items-center p-4 p-lg-5">
+              <div class="quote-mark">"</div>
+              <p class="body-text fst-italic flex-grow-1 mb-4">The psychometric assessment gave us clarity
+                we never had before.</p>
+              <div class="avatar">P</div>
+              <span class="badge-custom badge-accent">Parent</span>
+              <h3 class="h3 fs-6 m-0">Parent of ADMITra Student</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>-->
+
+    <section class="bg-accent py-5 text-center">
+      <div class="container py-lg-4" data-aos="fade-up" data-aos-duration="800">
+
+        <h2 class="h2 mb-0">
+          Start Your <em>Journey</em> Today
+        </h2>
+
+        <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+          <a href="https://core.admitra.io/b2b-enquiry" target="_blank"
+            class="btn btn-primary rounded-pill px-4 py-2 anim-hover-lift-sm">
+            Be our Business Partner
+          </a>
+          <a href="career-planning.html" class="btn btn-outline-dark rounded-pill px-4 py-2 anim-hover-lift-sm">
+            Explore Services
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white py-4 border-top border-3" style="border-color: var(--accent) !important;">
+    <div class="container pt-4">
+      <div class="row g-5 mb-5">
+        <div class="col-lg-4 text-center text-md-start">
+          <img src="assets/logo.png" alt="ADMITra Logo" style="max-height:80px; width:auto;">
+          <p class="body-text text-dark mb-1"> <span class="fw-bold">ADMITra</span> empowers education entrepreneurs,
+            advisors, and institutions with
+            structured solutions in academic planning, study abroad, and Ivy League admissions.</p>
+          <p class="body-text text-dark mb-1">Collaborate as a Referrer, Advisor, or Business Partner.</p>
+          <p class="body-text text-dark mb-4">Building the future of scientific education consulting.</p>
+          <div class="d-flex justify-content-center justify-content-md-start">
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 text-center text-md-start">
+          <div class="section-label text-dark border-white">QUICK LINKS</div>
+          <div class="d-flex flex-column">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="partner.html" class="footer-link">Partner With Us</a>
+
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 text-center text-md-start">
+          <div class="section-label text-dark">OUR SERVICES</div>
+          <div class="d-flex flex-column">
+            <a href="career-planning.html" class="footer-link">Career Planning</a>
+            <a href="psychometric-assessments.html" class="footer-link">Psychometric Assessments</a>
+            <a href="scholastic-coaching.html" class="footer-link">Scholastic Coaching</a>
+            <a href="study-abroad.html" class="footer-link">Study Abroad</a>
+            <a href="ivy-league.html" class="footer-link">Ivy League Coaching</a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 text-center text-md-start">
+          <div class="section-label text-dark">GET IN TOUCH</div>
+          <div class="d-flex flex-column gap-3 text-center text-md-start">
+
+            <a href="mailto:hello@admitra.io"
+              class="footer-link d-flex justify-content-center justify-content-md-start align-items-start gap-2">
+              <i class="bi bi-envelope-fill d-none d-md-inline"></i>
+              <span>hello@admitra.io</span>
+            </a>
+
+            <a href="tel:+917046673033"
+              class="footer-link d-flex justify-content-center justify-content-md-start align-items-start gap-2">
+              <i class="bi bi-telephone-fill d-none d-md-inline"></i>
+              <span>+91 70466 73033</span>
+            </a>
+
+            <div class="d-flex justify-content-center justify-content-md-start align-items-start gap-2">
+              <i class="bi bi-geo-alt-fill d-none d-md-inline"></i>
+              <span>
+                303, Rajshree Center,<br>
+                Near Kalaghoda, Sayajigunj,<br>
+                Vadodara-390020,<br>
+                GJ, IN
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="d-lg-flex justify-content-between">
+        <div class="text-center small text-dark">
+          © 2026 ADMITra. All Rights Reserved. |
+          <a href="privacy-policy.html" class="text-dark text-decoration-none">Privacy Policy</a> | <a
+            href="disclaimer.html" class="text-dark text-decoration-none">Disclaimer</a> | <a href="cookies.html"
+            class="text-dark text-decoration-none">Cookies</a> | <a href="sitemap.html"
+            class="text-dark text-decoration-none">Sitemap</a>
+        </div>
+        <div class="text-center small text-dark">
+          Design &amp; Developed by <a href="https://in.linkedin.com/company/netecx"
+            class="text-primary text-decoration-none" target="_blank">NETECX<sup>&reg;</sup></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+# =====================
+# OS Files
+# =====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =====================
+# IDE / Editor
+# =====================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# =====================
+# Logs
+# =====================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================
+# Laravel App (app/)
+# =====================
+app/.env
+app/.env.backup
+app/.env.production
+app/vendor/
+app/node_modules/
+app/public/hot
+app/public/storage
+app/storage/*.key
+app/.phpunit.result.cache
+app/Homestead.json
+app/Homestead.yaml
+
+# Internal dated backups inside app/
+app/app16-03-2026/
+app/resources16-03-2026/
+app/routes16-03-2026/
+
+# =====================
+# Backup Directory
+# =====================
+backup/
